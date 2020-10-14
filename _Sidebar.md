@@ -1,7 +1,7 @@
-* **[Home](https://github.com/Qui-Gon173/AiSD-2020/wiki)**
-* **[Введение](https://github.com/Qui-Gon173/AiSD-2020/wiki/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5)**
+* **[Home](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki)**
+* **[Введение](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5)**
 * **Требования по сдаче лаб**
-* **[Лабы](https://github.com/Qui-Gon173/AiSD-2020/wiki/%D0%9B%D0%B0%D0%B1%D1%8B)**
+* **[Лабы](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D1%8B)**
     * _**Лаба 0**_
     * _**Лаба 1**_
     * _**Лаба 2**_
@@ -12,4 +12,4 @@
     * _**Лаба 7**_
     * _**Лаба 8.1**_
     * _**Лаба 8.2**_
-* **[СПАСИТИ ПАМАГИТИ](https://github.com/Qui-Gon173/AiSD-2020/wiki/%D0%A1%D0%9F%D0%90%D0%A1%D0%98%D0%A2%D0%98-%D0%9F%D0%90%D0%9C%D0%90%D0%93%D0%98%D0%A2%D0%98)**
+* **[СПАСИТИ ПАМАГИТИ](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%A1%D0%9F%D0%90%D0%A1%D0%98%D0%A2%D0%98-%D0%9F%D0%90%D0%9C%D0%90%D0%93%D0%98%D0%A2%D0%98)**
