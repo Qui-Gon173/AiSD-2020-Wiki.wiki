@@ -2,7 +2,7 @@
 * **[Введение](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5)**
 * **Требования по сдаче лаб**
 * **[Лабы](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D1%8B)**
-    * _**Лаба 0**_
+    * [_**Лаба 0**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-0)
     * _**Лаба 1**_
     * _**Лаба 2**_
     * _**Лаба 3**_
