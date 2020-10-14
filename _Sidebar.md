@@ -3,13 +3,13 @@
 * **Требования по сдаче лаб**
 * **[Лабы](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D1%8B)**
     * [_**Лаба 0**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-0)
-    * _**Лаба 1**_
-    * _**Лаба 2**_
-    * _**Лаба 3**_
-    * _**Лаба 4**_
-    * _**Лаба 5**_
-    * _**Лаба 6**_
-    * _**Лаба 7**_
+    * [_**Лаба 1**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-1)
+    * [_**Лаба 2**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-2)
+    * [_**Лаба 3**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-3)
+    * [_**Лаба 4**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-4)
+    * [_**Лаба 5**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-5)
+    * [_**Лаба 6**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-6)
+    * [_**Лаба 7**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-7)
     * _**Лаба 8.1**_
     * _**Лаба 8.2**_
 * **[СПАСИТИ ПАМАГИТИ](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%A1%D0%9F%D0%90%D0%A1%D0%98%D0%A2%D0%98-%D0%9F%D0%90%D0%9C%D0%90%D0%93%D0%98%D0%A2%D0%98)**
