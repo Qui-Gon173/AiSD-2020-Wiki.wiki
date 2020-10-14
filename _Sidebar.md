@@ -10,6 +10,6 @@
     * [_**Лаба 5**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-5)
     * [_**Лаба 6**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-6)
     * [_**Лаба 7**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-7)
-    * _**Лаба 8.1**_
-    * _**Лаба 8.2**_
+    * [_**Лаба 8.1**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-8.1)
+    * [_**Лаба 8.2**_](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%9B%D0%B0%D0%B1%D0%B0-8.2)
 * **[СПАСИТИ ПАМАГИТИ](https://github.com/Qui-Gon173/AiSD-2020-Wiki/wiki/%D0%A1%D0%9F%D0%90%D0%A1%D0%98%D0%A2%D0%98-%D0%9F%D0%90%D0%9C%D0%90%D0%93%D0%98%D0%A2%D0%98)**
